@@ -1,0 +1,83 @@
+/* Style nshya za Auth Pages */
+.auth-body {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.auth-container {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+    width: 350px;
+    text-align: center;
+}
+
+.auth-container h2 {
+    color: #333;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #8cc63f;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #8cc63f;
+}
+
+.btn-auth {
+    background-color: #8cc63f;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn-auth:hover {
+    background-color: #72a333;
+}
+
+.auth-container p {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.auth-container a {
+    color: #8cc63f;
+    text-decoration: none;
+    font-weight: bold;
+}
+:root {
+    --lime: #8DB600;
+    --dark-green: #004d00;
+    --footer-grey: #222222;
+    --copyright-black: #1a1a1a;
+...
